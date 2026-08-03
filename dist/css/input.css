@@ -15,6 +15,7 @@
     --color-grey: #6a7282;
     --color-grey-100: #f3f4f6;
     --color-green: #25D366;
+    --color-developer: #b2c6c9;
 }
 
 @layer components {
